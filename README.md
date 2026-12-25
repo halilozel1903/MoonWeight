@@ -6,7 +6,9 @@
 
 Enter your weight and see what a scale would show on the Moon and on the planets. Written in SwiftUI.
 
-<!-- shots -->
+| Moon Weight |
+| :---: |
+| <img src="docs/screenshots/weight.png" width="220" alt="Moon Weight"> |
 
 ## How it works
 
